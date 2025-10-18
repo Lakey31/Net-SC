@@ -1,0 +1,15 @@
+# Network Scanner Mobile Edition - Python Dependencies
+# Phase 1 Requirements
+
+# HTTP client with async support
+httpx>=0.24.0
+
+# System and process utilities for resource monitoring
+psutil>=5.9.0
+
+# Note: These are the only external dependencies required for Phase 1
+# Both packages work reliably on Android Termux
+
+# Optional but recommended:
+# - Termux:API app for battery monitoring (install via F-Droid)
+#   On Termux: pkg install termux-api
